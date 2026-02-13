@@ -11,3 +11,5 @@ Realizaremos un catalogo en el cual se visualizar 3 clases.
 * App catalogo de peliculas: Agregar peliculas, lista de pelicular, eliminar y salir. 
 
 Aplicando los conceptos de herencia y polimorfismo. 
+
+![alt text](image.png)
